@@ -66,7 +66,8 @@ a {
   margin-bottom: 0.25rem;
 }
 
-.field input {
+.field input,
+.field select {
   width: 100%;
   padding: 0.6rem;
   font: inherit;
@@ -155,4 +156,110 @@ dd {
   margin: 0 0 0.75rem;
   font-weight: 600;
   overflow-wrap: anywhere;
+}
+
+.panel {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #ccfbf1;
+  border-radius: 0.75rem;
+}
+
+.panel h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.125rem;
+}
+
+.panel p {
+  margin: 0;
+}
+
+.transactions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.transactions li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #ccfbf1;
+}
+
+.transactions div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.who,
+.money {
+  font-weight: 600;
+}
+
+.money {
+  white-space: nowrap;
+}
+
+.in {
+  color: #166534;
+}
+
+.chart {
+  height: 220px;
+  margin: 0.75rem 0;
+}
+
+.tooltip {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 0.75rem;
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+}
+
+table {
+  width: 100%;
+  margin-top: 0.5rem;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.25rem 0;
+  text-align: left;
+}
+
+th:last-child,
+td:last-child {
+  text-align: right;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0 1rem;
+  text-align: left;
+}
+
+.filters .field {
+  flex: 1 1 8rem;
+}
+
+.filters button {
+  margin-bottom: 1rem;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 1rem;
 }

@@ -15,6 +15,7 @@ export default function Navbar() {
               <Link to="/dashboard">Dashboard</Link>
               <Link to="/send">Send</Link>
               <Link to="/topup">Top up</Link>
+              <Link to="/transactions">History</Link>
               <Link to="/profile">Profile</Link>
               <button onClick={logout}>Log out</button>
             </>

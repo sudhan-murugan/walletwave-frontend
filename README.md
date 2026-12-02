@@ -4,11 +4,11 @@ React app for WalletWave, a digital wallet where users top up a balance and send
 
 Backend: [walletwave-backend](https://github.com/sudhan-murugan/walletwave-backend)
 
-> Work in progress. Scaffold, auth and wallet pages are done.
+> Work in progress. Scaffold, auth, wallet pages, history and analytics are done.
 
 ## Tech stack
 
-React 19, Vite, React Router, Axios
+React 19, Vite, React Router, Axios, Recharts
 
 ## Setup
 
@@ -46,5 +46,5 @@ src/context      shared state (AuthProvider)
 src/services     API calls (axios)
 src/routes       route guards
 src/hooks        custom hooks
-src/utils        money formatting
+src/utils        money and date formatting
 ```
