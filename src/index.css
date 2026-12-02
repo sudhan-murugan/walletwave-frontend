@@ -1,0 +1,25 @@
+:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #134e4a;
+  background: #f0fdfa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+a {
+  color: #0f766e;
+}
