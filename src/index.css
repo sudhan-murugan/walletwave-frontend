@@ -23,3 +23,76 @@ body {
 a {
   color: #0f766e;
 }
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid #ccfbf1;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card {
+  max-width: 24rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #ccfbf1;
+  border-radius: 0.75rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.field input {
+  width: 100%;
+  padding: 0.6rem;
+  font: inherit;
+  border: 1px solid #5f8f89;
+  border-radius: 0.5rem;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  font: inherit;
+  color: #fff;
+  background: #0f766e;
+  border: 0;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.card button {
+  width: 100%;
+}
+
+.error {
+  margin: 0.25rem 0;
+  color: #b91c1c;
+}

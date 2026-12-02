@@ -4,7 +4,7 @@ React app for WalletWave, a digital wallet where users top up a balance and send
 
 Backend: [walletwave-backend](https://github.com/sudhan-murugan/walletwave-backend)
 
-> Work in progress. Phase 1 (project scaffold) is done.
+> Work in progress. Phases 1 (scaffold) and 2 (auth) are done.
 
 ## Tech stack
 
@@ -42,7 +42,7 @@ Open http://localhost:5173.
 ```
 src/pages        one component per page
 src/components   reusable UI pieces
-src/context      shared state (AuthContext)
+src/context      shared state (AuthProvider)
 src/services     API calls (axios)
 src/routes       route guards
 src/hooks        custom hooks
