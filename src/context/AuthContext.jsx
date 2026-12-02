@@ -58,6 +58,7 @@ export function AuthProvider({ children }) {
     status,
     retry,
     logout,
+    updateUser: setUser,
     login: async (data) => startSession(await loginUser(data)),
     register: async (data) => startSession(await registerUser(data)),
   }

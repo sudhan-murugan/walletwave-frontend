@@ -1,12 +1,12 @@
 import { Link, Navigate, useLocation } from 'react-router'
 import FormField from '../components/FormField.jsx'
 import { useAuth } from '../hooks/useAuth.js'
-import { useAuthForm } from '../hooks/useAuthForm.js'
+import { useForm } from '../hooks/useForm.js'
 
 export default function Register() {
   const { user, register } = useAuth()
   const location = useLocation()
-  const form = useAuthForm({ name: '', email: '', password: '' }, register)
+  const form = useForm({ name: '', email: '', password: '' }, register)
 
   if (user) return <Navigate to={location.state?.from ?? '/dashboard'} replace />
 

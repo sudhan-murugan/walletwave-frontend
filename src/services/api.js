@@ -38,11 +38,21 @@ api.interceptors.response.use(
   },
 )
 
-// Turns an axios error into text for the user and per-field messages for forms.
+// Thrown by a form's own checks, e.g. new FormError({ amount: 'Enter an amount' }).
+export class FormError extends Error {
+  constructor(fields) {
+    super('Please fix the highlighted fields')
+    this.fields = fields
+  }
+}
+
+// Turns an error into text for the user and per-field messages for forms.
 export function parseError(error) {
+  if (error instanceof FormError) return { message: error.message, fields: error.fields }
+
   const data = error.response?.data
   return {
-    message: data?.message ?? 'Could not reach the server. Please try again.',
+    message: error.userMessage ?? data?.message ?? 'Could not reach the server. Please try again.',
     fields: Object.fromEntries((data?.errors ?? []).map((e) => [e.field, e.message])),
   }
 }

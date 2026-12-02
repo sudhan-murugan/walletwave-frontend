@@ -1,12 +1,12 @@
 import { Link, Navigate, useLocation } from 'react-router'
 import FormField from '../components/FormField.jsx'
 import { useAuth } from '../hooks/useAuth.js'
-import { useAuthForm } from '../hooks/useAuthForm.js'
+import { useForm } from '../hooks/useForm.js'
 
 export default function Login() {
   const { user, login } = useAuth()
   const location = useLocation()
-  const form = useAuthForm({ email: '', password: '' }, login)
+  const form = useForm({ email: '', password: '' }, login)
 
   // Already logged in, or login just succeeded: go to the page they wanted.
   if (user) return <Navigate to={location.state?.from ?? '/dashboard'} replace />

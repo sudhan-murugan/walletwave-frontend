@@ -13,6 +13,9 @@ export default function Navbar() {
           {user ? (
             <>
               <Link to="/dashboard">Dashboard</Link>
+              <Link to="/send">Send</Link>
+              <Link to="/topup">Top up</Link>
+              <Link to="/profile">Profile</Link>
               <button onClick={logout}>Log out</button>
             </>
           ) : (
