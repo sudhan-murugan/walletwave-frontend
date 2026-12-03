@@ -4,7 +4,7 @@ React app for WalletWave, a digital wallet where users top up a balance and send
 
 Backend: [walletwave-backend](https://github.com/sudhan-murugan/walletwave-backend)
 
-> Work in progress. Scaffold, auth, wallet pages, history, analytics and tests are done.
+> Work in progress. Scaffold, auth, wallet pages, history, analytics, tests and deployment setup are done.
 
 ## Tech stack
 
@@ -37,6 +37,16 @@ Open http://localhost:5173.
 | Name | Purpose |
 | --- | --- |
 | `VITE_API_URL` | Backend address, without a trailing slash |
+
+## Deployment (Render)
+
+[render.yaml](render.yaml) describes a free static site. Deploy the [backend](https://github.com/sudhan-murugan/walletwave-backend) first, because the build needs its URL.
+
+1. In the Render dashboard: **New > Blueprint**, pick this repository, and apply it.
+2. When asked for `VITE_API_URL`, enter the API's URL without a trailing slash.
+3. Set the backend's `CLIENT_URL` to this site's URL, or the browser will block its requests (CORS).
+
+`VITE_API_URL` is built into the files, so changing it needs a new deploy. The build stops if it is missing.
 
 ## Structure
 

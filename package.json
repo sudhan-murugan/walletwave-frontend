@@ -31,5 +31,8 @@
   },
   "author": "sudhan-murugan",
   "license": "MIT",
-  "description": "React frontend for WalletWave, a digital wallet."
+  "description": "React frontend for WalletWave, a digital wallet.",
+  "engines": {
+    "node": ">=22.22"
+  }
 }
