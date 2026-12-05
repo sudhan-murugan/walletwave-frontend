@@ -3,7 +3,10 @@
 React app for WalletWave, a digital wallet where users top up a balance, send money to each other, and see their history and spending.
 
 - **Backend:** [walletwave-backend](https://github.com/sudhan-murugan/walletwave-backend). Its README explains [how transfers stay safe](https://github.com/sudhan-murugan/walletwave-backend#how-transfers-stay-safe).
-- **Live demo:** links will be added after deployment
+- **Live demo:** https://walletwave-2twq.onrender.com
+- **Live API docs:** https://walletwave-api.onrender.com/api/docs
+
+The free hosting sleeps when idle, so the first request can take up to a minute.
 
 ## Tech stack
 
